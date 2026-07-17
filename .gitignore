@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Alternate source visuals kept locally but not used by the final experience.
+public/media/image/02-arrival.webp
+public/media/image/07-wellness.webp
+public/media/image/09-pool.webp
+public/media/image/10-night.webp
